@@ -21,7 +21,7 @@
    Everything on the page recalculates from these lists.
    ===================================================================== */
 const SEASON = "2026–27";
-const UPDATED = "Nov 30, 2026";
+const UPDATED = "Dec 7, 2026";
 
 const GAMES = [
   { date: "2026-09-20", opponent: "Heights", gf: 5,  ga: 3, scorers: [42, 94, 9, 3, 8] },
@@ -33,6 +33,7 @@ const GAMES = [
   { date: "2026-11-15", opponent: "",        gf: 2,  ga: 4, scorers: [8, 11] },
   { date: "2026-11-22", opponent: "",        gf: 9,  ga: 2, scorers: [19, 19, 19, 24, 8, 9, 94, 10, 59] },
   { date: "2026-11-29", opponent: "",        gf: 5,  ga: 9, scorers: [3, 3, 22, 22, 86] },
+  { date: "2026-12-06", opponent: "",        gf: 1,  ga: 7, scorers: [98] },
 ];
 
 const LINES = {
@@ -42,23 +43,23 @@ const LINES = {
 };
 
 const ROSTER = [
-  { num: 14, name: "Mike Eppich",      line: "A", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
-  { num: 19, name: "Brian Maher",      line: "A", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
-  { num: 15, name: "Charlie Eppich",   line: "A", rsvp: ["Out", "In",  "In",  "In",  "Out", "In",  "Out", "Out", "Out"] },
-  { num: 98, name: "Bobby Malinowski", line: "A", rsvp: ["In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "Out"] },
-  { num: 24, name: "Matt Gresko",      line: "A", rsvp: ["In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "Out"] },
-  { num: 94, name: "Eugene Jurco",     line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
-  { num: 12, name: "Nick Bartucci",    line: "B", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "Out"] },
-  { num: 9,  name: "Cameron King",     line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "Out", "In",  "In"]  },
-  { num: 3,  name: "John Angerola",    line: "B", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "In"]  },
-  { num: 22, name: "Andy Gargiulo",    line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "Out", "In",  "In",  "In"]  },
-  { num: 8,  name: "Joe Godina",       line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "Out"] },
-  { num: 11, name: "Josh Ferreri",     line: "B", rsvp: ["In",  "",    "",    "In",  "In",  "Out", "In",  "Out", "In"]  },
-  { num: 7,  name: "Mike McBride",     line: "C", rsvp: ["Out", "In",  "Out", "In",  "In",  "In",  "Out", "In",  "In"]  },
-  { num: 10, name: "Marty McBride",    line: "C", rsvp: ["In",  "Out", "Out", "In",  "In",  "Out", "In",  "In",  "In"]  },
-  { num: 67, name: "Jackie Narowitz",  line: "C", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "In"]  },
-  { num: 59, name: "Amanda Jurco",     line: "C", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
-  { num: 42, name: "Steve Ultrup",     line: "C", rsvp: ["In",  "In",  "In",  "In",  "In",  "Out", "In",  "In",  ""]    },
+  { num: 14, name: "Mike Eppich",      line: "A", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "Out"] },
+  { num: 19, name: "Brian Maher",      line: "A", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
+  { num: 15, name: "Charlie Eppich",   line: "A", rsvp: ["Out", "In",  "In",  "In",  "Out", "In",  "Out", "Out", "Out", "Out"] },
+  { num: 98, name: "Bobby Malinowski", line: "A", rsvp: ["In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "Out", "In"]  },
+  { num: 24, name: "Matt Gresko",      line: "A", rsvp: ["In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "Out", "Out"] },
+  { num: 94, name: "Eugene Jurco",     line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
+  { num: 12, name: "Nick Bartucci",    line: "B", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "Out", "In"]  },
+  { num: 9,  name: "Cameron King",     line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "Out", "In",  "In",  "In"]  },
+  { num: 3,  name: "John Angerola",    line: "B", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "In"]  },
+  { num: 22, name: "Andy Gargiulo",    line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "Out", "In",  "In",  "In",  "In"]  },
+  { num: 8,  name: "Joe Godina",       line: "B", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "Out", "In"]  },
+  { num: 11, name: "Josh Ferreri",     line: "B", rsvp: ["In",  "",    "",    "In",  "In",  "Out", "In",  "Out", "In",  "Out"] },
+  { num: 7,  name: "Mike McBride",     line: "C", rsvp: ["Out", "In",  "Out", "In",  "In",  "In",  "Out", "In",  "In",  "Out"] },
+  { num: 10, name: "Marty McBride",    line: "C", rsvp: ["In",  "Out", "Out", "In",  "In",  "Out", "In",  "In",  "In",  "In"]  },
+  { num: 67, name: "Jackie Narowitz",  line: "C", rsvp: ["In",  "In",  "In",  "Out", "In",  "In",  "In",  "In",  "In",  "In"]  },
+  { num: 59, name: "Amanda Jurco",     line: "C", rsvp: ["In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In",  "In"]  },
+  { num: 42, name: "Steve Ultrup",     line: "C", rsvp: ["In",  "In",  "In",  "In",  "In",  "Out", "In",  "In",  "",    "In"]  },
 ];
 /* ===================================================================== */
 </script>
